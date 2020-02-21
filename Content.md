@@ -4,5 +4,5 @@ A collaborative project by Carnegie Mellon University at the direction of US Arm
 
 - Libraries and Packages
 
-- Datascience API
+- [Datascience API](https://github.com/cmunetcoms20/datascience/wiki/API)
 
