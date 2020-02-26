@@ -1,7 +1,7 @@
 This page will aim to clearly layout and document the Django API provided by default by launching the application.  
  
 ```
-GET /asn              // Returns the details about a particular ASN or list of ASN's.
+GET /asn          // Returns the details about a particular ASN or list of ASN's.
 
 {
 	"asn": ["123166", "434091", "392373"]
