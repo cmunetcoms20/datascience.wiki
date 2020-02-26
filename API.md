@@ -2,7 +2,8 @@ This page will aim to clearly layout and document the Django API provided by def
  
 ```
 GET /asn          // Returns the details about a particular ASN or list of ASN's.
-
+```
+```json
 {
 	"asn": ["123166", "434091", "392373"]
 }
