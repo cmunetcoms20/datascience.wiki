@@ -37,3 +37,13 @@ GET /ip            // Returns the details about a particular IP or list of IP's.
 {
 	"ip":["128.237.129.154"]
 }
+
+returns
+
+{
+    "asns": [
+        {
+            "17054": 76.83333333333336
+        }
+    ]
+}
