@@ -32,4 +32,7 @@ returns
 ```
 GET /ip            // Returns the details about a particular IP or list of IP's.
 ```
-
+```json
+{
+	"ip":["128.237.129.154"]
+}
