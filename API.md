@@ -7,7 +7,7 @@ GET /asn          // Returns the details about a particular ASN or list of ASN's
 	"asn": ["123166", "434091", "392373"]
 }
 ```
-### Returns
+### Response
 
 ```json
 {
