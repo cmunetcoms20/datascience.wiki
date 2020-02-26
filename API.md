@@ -31,6 +31,6 @@ GET /asn          // Returns the details about a particular ASN or list of ASN's
 
 
 ```
-GET /ip                // Returns the details about a particular IP or list of IP's.
+GET /ip            // Returns the details about a particular IP or list of IP's.
 ```
 
