@@ -29,8 +29,8 @@ GET /asn          // Returns the details about a particular ASN or list of ASN's
 ```
 
 
-# Get all of the details about a particular IP.
+
 ```
-GET /ip
+GET /ip                // Returns the details about a particular IP or list of IP's.
 ```
 
