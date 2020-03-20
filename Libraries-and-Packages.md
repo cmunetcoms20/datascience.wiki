@@ -1,11 +1,11 @@
 The following packages are included and utilized within the install and normal operation of this application:  
 
-ansible?
-docker
-aws CLI
-json
+ansible?  
+docker  
+aws CLI  
+json  
 pandas
-numpy 
+numpy   
 matplotlib  
 ipaddress  
 networkx  
