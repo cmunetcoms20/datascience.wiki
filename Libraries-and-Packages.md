@@ -1,6 +1,6 @@
 The following packages are included and utilized within the install and normal operation of this application:  
 
-ansible?  
+ansible  
 docker  
 aws CLI  
 json  
@@ -10,6 +10,6 @@ matplotlib
 ipaddress  
 networkx  
 scipy  
-redis  
+redis==4.3.0  
 
   
