@@ -49,6 +49,7 @@ returns
 }
 
 To run the exact commands from the demo, in a variety of ways:
+```
 
 # Bash
 ```bash
