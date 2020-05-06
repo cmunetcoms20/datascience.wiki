@@ -50,6 +50,7 @@ returns
 
 To run the exact commands from the demo, in a variety of ways:
 
+# Bash
 ```bash
 curl --location --request GET 'http://ec2-54-80-241-7.compute-1.amazonaws.com:8000/asn' \
 --header 'Content-Type: application/json' \
